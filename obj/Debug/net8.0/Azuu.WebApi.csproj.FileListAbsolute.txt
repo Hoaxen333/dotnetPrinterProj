@@ -1,0 +1,68 @@
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/appsettings.Development.json
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/appsettings.json
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/Azuu.WebApi
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/Azuu.WebApi.deps.json
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/Azuu.WebApi.runtimeconfig.json
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/Azuu.WebApi.dll
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/Azuu.WebApi.pdb
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.csproj.AssemblyReference.cache
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.AssemblyInfoInputs.cache
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.AssemblyInfo.cs
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.csproj.CoreCompileInputs.cache
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.MvcApplicationPartsAssemblyInfo.cs
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.MvcApplicationPartsAssemblyInfo.cache
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.sourcelink.json
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/staticwebassets.build.json
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/staticwebassets.development.json
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/staticwebassets/msbuild.Azuu.WebApi.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/staticwebassets/msbuild.build.Azuu.WebApi.props
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Azuu.WebApi.props
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Azuu.WebApi.props
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/scopedcss/bundle/Azuu.WebApi.styles.css
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.Web.4A657491.Up2Date
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.dll
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/refint/Azuu.WebApi.dll
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.pdb
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/Azuu.WebApi.genruntimeconfig.cache
+/Users/elmodai/dev/azuu-webapi/Azuu.WebApi/obj/Debug/net8.0/ref/Azuu.WebApi.dll
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\appsettings.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\Azuu.WebApi.staticwebassets.endpoints.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\Azuu.WebApi.exe
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\Azuu.WebApi.deps.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\Azuu.WebApi.runtimeconfig.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\Azuu.WebApi.dll
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\Azuu.WebApi.pdb
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.WebApi.csproj.AssemblyReference.cache
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.WebApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.WebApi.AssemblyInfoInputs.cache
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.WebApi.AssemblyInfo.cs
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.WebApi.csproj.CoreCompileInputs.cache
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.WebApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.WebApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\scopedcss\bundle\Azuu.WebApi.styles.css
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.Web.4A657491.Up2Date
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.WebApi.dll
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\refint\Azuu.WebApi.dll
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.WebApi.pdb
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\Azuu.WebApi.genruntimeconfig.cache
+C:\Users\Mohamad Ibraimo\Downloads\azuu-webapi-main\azuu-webapi-main\Azuu.WebApi\obj\Debug\net8.0\ref\Azuu.WebApi.dll

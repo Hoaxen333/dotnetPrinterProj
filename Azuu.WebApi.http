@@ -1,0 +1,6 @@
+@Azuu.WebApi_HostAddress = http://localhost:5085
+
+GET {{Azuu.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
